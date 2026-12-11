@@ -18,6 +18,7 @@ tools:
 - name: ggupset
   owner: iuc
   revisions:
+  - d545190b38a8
   - f005c350af7f
   tool_panel_section_label: Graph/Display Data
 - name: intervene
