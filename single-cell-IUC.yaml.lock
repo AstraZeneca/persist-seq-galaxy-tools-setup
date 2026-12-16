@@ -9,6 +9,7 @@ tools:
   - 3282f998ed6a
   - 3b5ef3b00cdd
   - 4338bf96809e
+  - 4d68f9b44905
   - 5c3ebe2adc77
   - 5e9171dc8244
   - 6bd82ed14acd
@@ -38,6 +39,7 @@ tools:
   - 5a5468c0d26f
   - 62acdd96d4a0
   - 6adf98e782f3
+  - 6e2994f0005e
   - 6f5349dd5c49
   - 70fa84e99463
   - 7647e5cd1b8b
@@ -56,6 +58,7 @@ tools:
 - name: anndata_manipulate
   owner: iuc
   revisions:
+  - 1776f874d8ae
   - 3d748954434b
   - 417dc257dbbd
   - 43cb7b5a6fe7
@@ -80,6 +83,7 @@ tools:
   - 33c0081e16c6
   - 383dcb0500f9
   - 3a9aee9e3551
+  - 3b71f2175163
   - 6f0d0c784f09
   - 8d71879034eb
   - 9301df6f892d
